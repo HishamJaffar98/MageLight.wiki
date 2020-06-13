@@ -1,1 +1,3 @@
-Welcome to the MageLight wiki!
+# Welcome to the MageLight wiki!
+***
+
