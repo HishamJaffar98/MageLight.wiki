@@ -20,7 +20,7 @@ An auto lane defense game that borrows minor concepts of buffs and debuffs used 
 - Progressive Learning
 
 ## Mechanics Summary
-Players will place different wizard/witch defenders to defend their base against the attackers. Certain wizard types will be super effective against certain monsters. 
+Players will place different defenders to defend their base against the attackers. Certain wizard types will be super effective against certain monsters. 
 
 ## Features
 1. Defenders
