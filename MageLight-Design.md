@@ -56,12 +56,16 @@ Players will place different wizard/witch defenders to defend their base against
    - Flying-type enemy(***when flying***) X Any defender (***other than time-archer***) = Immune against all defenses if flying
    - Flying-type enemy(***When slowed down***) X Any defender =  Takes normal damage
 
-4. UI
+4. Game specific objects
    - Base Points
    - Resource counter
    - Level Countdown timer
    - Defender bar (***To select defender to place***)
-   - Defender Stats
+   - Defender Stats 
+   - Difficulty
+     - Easy ---> All enemies have ***base*** health
+     - Medium ---> All enemies have ***base+15*** health
+     - Hard ---> All enemies have ***base+30*** health
 
 5. Waves
    - Randomized Enemy types per Wave. 
@@ -73,8 +77,52 @@ Players will place different wizard/witch defenders to defend their base against
 
 ## Assets Used
 1. Animations
-   1. 
+   - Attackers
+     - Attack
+     - Move
+     - Special Maneuever 
+     - Special Attack (Animated using code)
+   - Defenders
+     - Idle
+     - Attack
+     - Projectile
+   - Slider Animation
+     - Level Countdown timer
+     - Volume Options
+     - Difficulty Options
+2. Audio
+   - Splash Screen Audio
+   - Game Audio 1 
+   - Game Audio 2 (Unlocked at the end of the game)
+   - Level completion Audio
+   - Defender Placed audio
+   - Level Failed Audio
+3. Images
+   - Splash Screen Background
+   - Start Menu Background
+   - Options Menu Background
+   - Beasts of Magelight Background
+   - Game Background
+4. Sprites
+   - 6 Attackers Sprites
+   - 6 Defender Sprites
+   - 4 Projectile Sprites
+   - Mana Potion (**Resource**) sprite
+   - UI Sprites (**Buttons, Arrows, Scroll Panel**)
+5. Particle Effects
+   - Glitter effect for Attacker death
 
+## Game Windows
+- Splash Screen
+- Start Menu
+- Options Menu (*Options maintained throughout the game using* ***PlayerPrefs***)
+- Enemy Details Screen (**Beasts of MageLight Screen**)
+- Level 1-6
+- Pause Menu
+- Game Over Screen
+
+## Special Unlock
+After the player finishes the game, two buttons will show up within the options menu so the player can switch between the new song and the old song.
 
 
 
